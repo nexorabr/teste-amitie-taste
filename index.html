@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Amitié Boulangerie: padaria e confeitaria em Americana</title>
+<meta name="description" content="Pães de casca crocante, café da manhã, doces e pizza de forno na Rua São Salvador, 965. Peça pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amitié Boulangerie: padaria e confeitaria em Americana">
+<meta property="og:description" content="Pães, café da manhã, doces e pizza de forno. Peça pelo WhatsApp.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fbf3ea">
+<meta name="site-kind" content="other"><meta name="page-type" content="place"><meta name="page-kind" content="place">
+<!-- canonical: quando o domínio do cliente existir -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..600,0..100,0..1&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #fbf3ea; --p-surface: #f4d3bb; --p-ink: #2a1a24; --p-muted: #664c50;
+  --p-accent: #b4482a; --p-accent-ink: #ffffff; --p-action: #b4482a; --p-action-ink: #ffffff;
+  --p-inv-bg: #2a1a24; --p-inv-surface: #362731; --p-inv-ink: #fbf3ea; --p-inv-muted: #a5999c;
+  --p-inv-accent: #fbf3ea; --p-inv-accent-ink: #2a1a24; --p-inv-action: #fbf3ea; --p-inv-action-ink: #2a1a24;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-axes: 'SOFT' 30, 'WONK' 0;
+}
+</style>
+<style>
+html, body { overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+.menu-card .panel { --p-h: 212px; }
+.type-moment { margin: var(--s-4) 0 var(--s-6); font: var(--display-weight) clamp(42px, 8.6vw, 124px)/1.02 var(--font-display); letter-spacing: -0.03em; }
+.type-moment a { display: block; color: inherit; text-decoration: none; background: none; }
+html .type-moment a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.wall picture, .close__media picture { display: contents; }
+.close__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+.visit { align-content: space-between; align-self: stretch; }
+html[data-type="place"]:is([data-buttons]) .visit .btn.btn--secondary { background: var(--p-bg); padding-inline: 24px; text-decoration: none; }
+.ts .t-lead { margin: var(--s-3) 0 var(--s-5); }
+.ts .rows > li { min-height: 60px; align-items: center; }
+.ts .rows__name { font-size: 18px; }
+@media (min-width: 1024px) and (min-height: 860px) { .hero--place { --photo: 530px; } }
+.ts__side { display: flex; flex-direction: column; justify-content: space-between; gap: var(--s-5); }
+.ts__small img { width: 100%; }
+@media (min-width: 1024px) {  }
+@media (min-width: 640px) and (max-width: 1023px) { #visit .pl-photo > img { aspect-ratio: 2 / 1; } }
+.pedido { display: grid; gap: var(--s-4); color: inherit; text-decoration: none; }
+.pedido .frame { aspect-ratio: 4 / 3; }
+.pedido picture { display: contents; }
+.pedido .frame .frame__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pedido .frame { position: relative; }
+.pedido { grid-row: span 3; grid-template-rows: subgrid; }
+@media (max-width: 1023px) {
+  html[data-type="place"][data-buttons] .visit .btn.btn--secondary { background: var(--p-surface); }
+  .closing__links .footer__col { grid-column: span 6; }
+  .ts__side { display: contents; }
+  .ts__side > div { grid-column: 1 / -1; }
+  .ts > .ts__tall, .ts__small, .pedidos > .pedido { grid-column: span 6; }
+  .ts .ts__tall img, .ts .ts__small picture > img, .pedido .frame { aspect-ratio: 4 / 5; max-height: none; object-fit: cover; }
+}
+.pedido p, .mesa__head > * { margin: 0; }
+.mesa__head { align-items: start; margin-bottom: var(--s-7); }
+.wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: var(--s-7); }
+.wall > :first-child { grid-column: span 2; }
+.wall > * { height: min(400px, 44svh); margin: 0; overflow: hidden; }
+.wall img { width: 100%; height: 100%; object-fit: cover; }
+#salao .mo-wh__text { margin: 0; font-size: clamp(24px, 2vw, 28px); line-height: 1.3; }
+@media (max-width: 639px) {
+  .pedidos > .pedido .frame { aspect-ratio: 2 / 3; }
+  .wall { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: var(--s-6); }
+  .wall > * { height: 184px; }
+  .wall > :first-child { grid-column: 1 / -1; height: 204px; }
+  .hero--place > img.hero__bg { object-position: 88% 60%; }
+  .mesa__head { row-gap: var(--s-3); margin-bottom: var(--s-6); }
+  .type-moment { margin: var(--s-3) 0 var(--s-5); }
+  .visit { gap: var(--s-4); }
+  .visit__rows > li { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--s-3); padding-block: 0; }
+  .visit__rows > li > :last-child { text-align: right; }
+  #visit .pl-photo > img { aspect-ratio: 16 / 9; }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: place. deal: hero place (fixo), nav-cards, footer-columns, close-photo, ritmo surface-pairs, botões block,
+     marca ring, oferta tall-small (a segunda, em pair), o lugar wall, momento tipográfico address, rooms sem uso.
+     cores do cliente (parede pêssego, laranja do trigo do logo, berinjela da fachada) no lugar da paleta sorteada.
+     tipo: fraunces. momento: word-highlight em #salao. -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Pular para o conteúdo</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Amitié Boulangerie</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item">
+        <a class="nav__link" href="#balcao">Cardápio <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu"><div class="wrap grid">
+          <a class="menu-card span-3" href="#balcao"><div class="panel"><img class="frame__img" src="img/paes.jpg" alt="" loading="lazy"></div><span class="t-card">Pães</span><span class="t-small muted">Baguetes e casca crocante</span></a>
+          <a class="menu-card span-3" href="#balcao"><div class="panel"><img class="frame__img" src="img/tortinhas.jpg" alt="" loading="lazy"></div><span class="t-card">Doces</span><span class="t-small muted">Tortinhas, mousses e bolos</span></a>
+          <a class="menu-card span-3" href="#mesa"><div class="panel"><img class="frame__img" src="img/cafe.jpg" alt="" loading="lazy"></div><span class="t-card">Café da manhã</span><span class="t-small muted">Pão tostado, ovos e cappuccino</span></a>
+          <a class="menu-card span-3" href="#mesa"><div class="panel"><img class="frame__img" src="img/pizza.jpg" alt="" loading="lazy"></div><span class="t-card">Pizza</span><span class="t-small muted">Massa fina, borda estufada</span></a>
+        </div></div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#mesa">Pizza</a></div>
+      <div class="nav__item"><a class="nav__link" href="#salao">Salão</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">Endereço</a></div>
+    </nav>
+    <div class="nav__actions"><a class="btn btn--primary" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="img/hero.jpg" width="1920" height="1072" alt="Cesto de baguetes e pães de casca crocante sobre a bancada, com a parede pêssego de raminhos desenhados" style="--ly-pos: 50% 62%; --ly-pos-phone: 78% 60%" fetchpriority="high" data-source="commissioned" data-subject="pães">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Padaria e confeitaria em Americana</h1>
+        <p class="hero__lead">Pães, doces, café da manhã e pizza. Nota 4,4 no Google em mais de mil avaliações.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Endereço da padaria</h2>
+      <p class="type-moment"><a class="rua" href="https://www.google.com/maps/search/?api=1&amp;query=Amiti%C3%A9+Boulangerie+Americana+SP" target="_blank" rel="noopener">Rua São Salvador, 965</a></p>
+      <div class="grid grid--top">
+        <div class="visit visit--card span-6">
+          <address class="visit__address">Parque Residencial Nardini<br>Americana, SP</address>
+          <ul class="visit__rows">
+            <li><span>WhatsApp</span><span><a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Voc%C3%AAs%20est%C3%A3o%20abertos%20hoje%3F%20At%C3%A9%20que%20horas%3F" target="_blank" rel="noopener">(19) 99369-2000</a></span></li>
+            <li><span>Para comer aqui</span><span>Mesas no salão</span></li>
+            <li><span>Horário de hoje</span><span>A gente passa na conversa</span></li>
+          </ul>
+          <div><a class="btn btn--secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Amiti%C3%A9+Boulangerie+Americana+SP" target="_blank" rel="noopener">Ver como chegar</a></div>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1.3333"><picture><source media="(max-width: 639px)" srcset="img/fachada-m.jpg"><img src="img/fachada.jpg" width="1240" height="930" alt="Fachada da Amitié Boulangerie, branca com a placa berinjela, num dia de céu azul" loading="lazy" data-source="client" data-subject="fachada"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="balcao" aria-labelledby="balcao-h">
+    <div class="wrap">
+      <div class="grid ts">
+        <div class="span-6 ts__side">
+          <div>
+            <h2 id="balcao-h">Pães e doces do balcão</h2>
+            <p class="t-lead">O que tem hoje e os valores, a gente passa na conversa.</p>
+            <ul class="rows">
+              <li><span class="rows__name">Baguetes e pães de casca crocante</span><a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Quais%20p%C3%A3es%20voc%C3%AAs%20t%C3%AAm%20hoje%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pães</a></li>
+              <li><span class="rows__name">Tortinhas de frutas vermelhas</span><a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Tem%20tortinha%20de%20frutas%20vermelhas%20hoje%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir tortinhas</a></li>
+              <li><span class="rows__name">Mousses e bolos da vitrine</span><a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Quais%20bolos%20e%20mousses%20voc%C3%AAs%20t%C3%AAm%20na%20vitrine%20hoje%3F" target="_blank" rel="noopener">Pedir bolos</a></li>
+            </ul>
+          </div>
+          <figure class="pl-photo ts__small" style="--pl-r: 1.78"><picture><source media="(max-width: 639px)" srcset="img/tortinhas-m.jpg"><source media="(max-width: 1023px)" srcset="img/tortinhas.jpg"><img src="img/tortinhas-larga.jpg" width="1240" height="698" alt="Três tortinhas de frutas vermelhas num prato de pé branco" loading="lazy" data-source="commissioned" data-subject="tortinhas"></picture></figure>
+        </div>
+        <figure class="pl-photo pl-photo--end span-6 start-7 ts__tall" style="--pl-r: .8"><picture><source media="(max-width: 639px)" srcset="img/paes-m.jpg"><img src="img/paes.jpg" width="1180" height="1476" alt="Mãos seguram um saco de papel com duas baguetes e um pão redondo" loading="lazy" data-source="commissioned" data-subject="baguetes"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mesa" aria-labelledby="mesa-h">
+    <div class="wrap">
+      <div class="grid mesa__head"><h2 class="span-6" id="mesa-h">Café da manhã e pizza</h2><p class="span-6 start-7">Para comer no salão ou combinar pelo WhatsApp.</p></div>
+      <div class="grid pedidos">
+        <a class="pedido span-6" href="https://wa.me/5519993692000?text=Oi%21%20Quero%20saber%20do%20caf%C3%A9%20da%20manh%C3%A3%20da%20Amiti%C3%A9." target="_blank" rel="noopener">
+          <div class="frame frame--photo"><picture><source media="(max-width: 639px)" srcset="img/cafe-p.jpg"><source media="(max-width: 1023px)" srcset="img/cafe-m.jpg"><img class="frame__img" src="img/cafe.jpg" width="1240" height="930" alt="Prato com pão tostado e ovos mexidos ao lado de um cappuccino" loading="lazy" data-source="commissioned" data-subject="café da manhã"></picture></div>
+          <h3 class="t-card">Pão tostado, ovos mexidos e cappuccino</h3>
+          <p><span class="link">Pedir café</span></p>
+        </a>
+        <a class="pedido span-6" href="https://wa.me/5519993692000?text=Oi%21%20Quero%20pedir%20uma%20pizza.%20Quais%20sabores%20voc%C3%AAs%20t%C3%AAm%20hoje%3F" target="_blank" rel="noopener">
+          <div class="frame frame--photo"><picture><source media="(max-width: 639px)" srcset="img/pizza-p.jpg"><source media="(max-width: 1023px)" srcset="img/pizza-m.jpg"><img class="frame__img" src="img/pizza.jpg" width="1240" height="930" alt="Pizza de borda estufada saindo do forno na pá" loading="lazy" data-source="commissioned" data-subject="pizza"></picture></div>
+          <h3 class="t-card">Pizza de forno, massa fina e borda estufada</h3>
+          <p><span class="link">Pedir pizza</span></p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="salao" data-moment="word-highlight" aria-labelledby="salao-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <h2 class="span-6" id="salao-h">O salão da Amitié</h2>
+        <p class="mo-wh__text span-6 start-7">Amitié quer dizer <strong>amizade</strong> em francês. Na lousa está escrito Bienvenue, e em volta dela ficam o balcão de pães, a vitrine de doces e as mesas para sentar.</p>
+      </div>
+      <div class="wall">
+        <figure><picture><source media="(max-width: 639px)" srcset="img/salao-m.jpg"><img src="img/salao.jpg" width="1280" height="854" alt="Salão com parede pêssego, mesa de pães embalados e mesas de madeira ao fundo" data-source="client" data-subject="salão"></picture></figure>
+        <figure><picture><source media="(max-width: 639px)" srcset="img/vitrine-m.jpg"><img src="img/vitrine.jpg" width="760" height="1014" alt="Atendente repõe doces na vitrine" data-source="commissioned" data-subject="vitrine"></picture></figure>
+        <figure><picture><source media="(max-width: 639px)" srcset="img/doces-m.jpg"><img src="img/doces.jpg" width="760" height="1014" alt="Vitrine com tortinhas de frutas vermelhas e plaquinhas da Amitié" data-source="client" data-subject="doces"></picture></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Peça seu pão, doce ou pizza</h2><p class="t-lead">Diga o que quer e a gente responde o que tem e quanto fica.</p></div>
+        <a class="btn btn--primary" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><picture><source media="(max-width: 639px)" srcset="img/lousa-m.jpg"><img src="img/lousa.jpg" width="1400" height="934" alt="Lousa com a palavra Bienvenue acima do balcão de doces" loading="lazy" style="--pos: 50% 6%" data-source="client" data-subject="lousa"></picture></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Amitié Boulangerie</a>
+          <p class="footer__lede">Padaria e confeitaria em Americana.</p>
+        </div>
+        <div class="span-3 footer__col"><h3>Cardápio</h3><ul><li><a href="#balcao">Pães e doces</a></li><li><a href="#mesa">Café da manhã e pizza</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Endereço</h3><ul><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Amiti%C3%A9+Boulangerie+Americana+SP" target="_blank" rel="noopener">Rua São Salvador, 965</a></li><li><a href="#salao">O salão</a></li></ul></div>
+      </div>
+      <div class="footer__legal"><span>&copy; 2026 Amitié Boulangerie</span></div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Pedido">
+  <a class="btn btn--primary" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
